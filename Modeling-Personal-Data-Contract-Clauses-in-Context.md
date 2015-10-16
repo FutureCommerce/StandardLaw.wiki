@@ -5,11 +5,6 @@ The initial prototype in this repo focuses on "Standard Law" contract clauses re
 
 * The middle layer is for the role by role contracts, which we call "Participation Agreements" 
 
-* The bottom layer is for the most detailed and dynamic agreements "Authorization Terms".  The OAuth 2 grants of permissions to access protected resources operate at this most granular and rapidly changing third tier. 
-
-Work to do: 
-
-* Create at least a placeholder "System Rules" file.
-* Create several "Authorization Terms" files (or standard structured content within a file that is modified each time the terms change).  
+* The bottom layer is for the most detailed and dynamic agreements "Authorization Terms".  The OAuth 2 grants of permissions to access protected resources operate at this most granular and rapidly changing third tier.   
 
 Having the "scope" of authorizations and current state of permissions exist as data in file form in the GitHub repo in intended to ensure the simplest possible yet realistic design that keeps all the material business, legal and technical aspects of the implementation transparent and understandable.  The idea is to promote deep understanding by business, legal and technical stakeholders alike, of the same actual operations and functions of the system.  Though permission management would ordinarily be handled by a database and other sets of processes and systems, overall it serves the purpose of this demo best to instantiate the individual grants of authorization as human readable files observable with any standard web browser.  
